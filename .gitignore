@@ -1,0 +1,12 @@
+# Persönlicher Spielstand (wird beim Start neu angelegt)
+savegame.json
+*.tmp
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# PyCharm
+.idea/
