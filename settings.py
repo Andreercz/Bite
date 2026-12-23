@@ -34,7 +34,7 @@ ROD_CAST_ANGLE = 22        # Rute direkt nach dem Wurf (nach vorne geschnellt)
 
 START_LOCATION = "Pond"    # Ort, an dem das Spiel beginnt
 START_MONEY = 25           # Startguthaben in $
-AUTOSAVE_INTERVAL = 3.0    # Alle x Sekunden wird geprüft, ob gespeichert werden muss
+AUTOSAVE_INTERVAL = 30.0   # Alle x Sekunden (Fänge, Reisen und Käufe werden zusätzlich sofort gespeichert)
 TRAVEL_FADE_TIME = 0.45    # Dauer des Aus- bzw. Einblendens beim Reisen (Sekunden)
 STATE_FADE_TIME = 0.3      # Überblendung zwischen Hauptmenü und Spiel (Sekunden)
 

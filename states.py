@@ -155,6 +155,7 @@ class PlayState(State):
     def reset(self):
         """Angeln abbrechen, z. B. beim Zurückkehren ins Hauptmenü."""
         self.fishing.reset()
+        self.data.treasure_escaped()   # hing der Schatz am letzten Anbiss, ist die Karte verbraucht
         self.toast.image = None
         self.window = None
         self.pending_catch = None

@@ -94,6 +94,10 @@ class TravelWindow(Window):
         if name == self.player.location:
             self.show_message(f"You are already at the {name}.", good=False)
         elif name in self.player.unlocked_locations:
+            if self.player.duel is not None:
+                # Sonst könnte man den Fisch des Gegners an einem Ort mit größeren Arten überbieten
+                self.show_message("Finish your duel first!", good=False)
+                return
             self.on_travel(name)
             self.close()
         else:

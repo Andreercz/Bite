@@ -1,5 +1,6 @@
 # Persönlicher Spielstand (wird beim Start neu angelegt)
 savegame.json
+savegame.bak
 *.tmp
 
 # Python

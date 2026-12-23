@@ -50,7 +50,7 @@ def load_game(path=SAVE_PATH):
     try:
         data = json.loads(path.read_text(encoding="utf-8"))
         return PlayerData.from_dict(data["player"])
-    except (OSError, ValueError, KeyError, TypeError) as error:
+    except (OSError, ValueError, KeyError, TypeError, AttributeError) as error:
         backup = path.with_suffix(".bak")
         os.replace(path, backup)
         print(f"Save file could not be read ({error}). It was moved to {backup.name}.")

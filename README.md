@@ -76,7 +76,7 @@ install the requirements and run `main.py`.
   own (1 every 8 seconds). Max energy grows with your Angler level.
 - **Duels:** now and then a challenger walks down the pier. Accept and he catches a fish first;
   you get 3 catches to land a bigger one (in cm). Win and you get double your stake. Stakes depend
-  on the location. Very rarely one of the two champions shows up: **Angelchampion Andre** (black
+  on the location. You can't travel until the duel is over. Very rarely one of the two champions shows up: **Angelchampion Andre** (black
   hair, rod on his shoulder, with two bikini girls in tow) or **Angelchampion Nico** (blond, blue
   eyes, riding a raptor). They're almost impossible to beat and only duel for huge stakes (at least $10,000). Beat one and you earn a
   **Champion Medal**, shown under "Champions defeated" in the statistics of the pause menu.
@@ -165,3 +165,4 @@ Your progress (money, gear, inventory, Fishdex, finds and aquarium) is saved aut
 | `market_stall.py` | Clickable Black Market hut in the scene       |
 | `ui.py`       | Fonts, text, buttons and the logo                |
 | `settings.py` | Screen size, layout values and colors            |
+| `test_bite.py` | Tests, run with `python -m unittest`            |
